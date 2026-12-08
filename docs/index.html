@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c1719">
+  <meta name="description" content="领取摄影卡包，撕开封条，把真实器材、鸟类、飞机与摄影作品收入图鉴。">
+  <title>相机世界 · 拆包台</title>
+  <link rel="stylesheet" href="./src/lab.css">
+</head>
+<body>
+  <svg class="icon-library" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-lens" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M8 3H5a2 2 0 0 0-2 2v3m13-5h3a2 2 0 0 1 2 2v3m0 8v3a2 2 0 0 1-2 2h-3m-8 0H5a2 2 0 0 1-2-2v-3"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><rect x="2.6" y="6.8" width="18.8" height="13" rx="2.2"/><path d="m7.2 6.8 1.6-3h6.4l1.6 3M17.8 10h.3"/><circle cx="12" cy="13.3" r="3.5"/></symbol>
+    <symbol id="i-bird" viewBox="0 0 24 24"><path d="m2.5 18.8 4.4-5.2 1.4-5.2a5.4 5.4 0 0 1 9.1-3.3l3.9 1.2-3.5 2.3-.9 3.7c-.9 3.7-3.2 5.6-7 5.6H7.8l-3.5 2.5zm10.8-6.4-4.8 4.4"/><path d="M14.8 6.9h.3"/></symbol>
+    <symbol id="i-plane" viewBox="0 0 24 24"><path d="M12 2.8c1 0 1.8 1.1 1.8 2.3v5l6.9 4.5v2.1l-6.9-2.2v3.6l2.4 1.7v1.5L12 20.4l-4.2.9v-1.5l2.4-1.7v-3.6l-6.9 2.2v-2.1l6.9-4.5v-5c0-1.2.8-2.3 1.8-2.3Z"/></symbol>
+    <symbol id="i-film" viewBox="0 0 24 24"><rect x="3.5" y="4" width="17" height="16" rx="2"/><path d="M8 4v16m8-16v16m-12.5-11H8m-4.5 6H8m8-6h4.5M16 15h4.5"/></symbol>
+    <symbol id="i-pack" viewBox="0 0 24 24"><rect x="5.5" y="3" width="13" height="18" rx="2"/><path d="M5.5 7h13m-13 10h13"/><path d="M12 9.3c.4 1.6 1 2.2 2.7 2.7-1.7.4-2.3 1-2.7 2.7-.4-1.7-1-2.3-2.7-2.7 1.7-.5 2.3-1.1 2.7-2.7Z"/></symbol>
+    <symbol id="i-stack" viewBox="0 0 24 24"><rect x="7.5" y="3" width="11.5" height="15.2" rx="1.8"/><path d="M5.1 6.7c-.9.1-1.6.9-1.6 1.9v10c0 1 .8 1.9 1.9 1.9h9.2m-4-13.9h5.3m-5.3 3.8h5.3"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5m0-8h.03"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5.5 12 4.3 4.3 8.7-8.6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-save" viewBox="0 0 24 24"><path d="M4.2 4.2h13.3l2.3 2.3v13.3H4.2z"/><path d="M8 4.2v5.7h8V4.2M8 19.8v-6h8v6"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3.5v11m-4-4 4 4 4-4M4.5 16v3.8h15V16"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.2 9.4c0 4.2-8.2 8.8-8.2 8.8s-8.2-4.6-8.2-8.8a4.5 4.5 0 0 1 8.2-2.5 4.5 4.5 0 0 1 8.2 2.5Z"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5.7" y="10" width="12.6" height="10" rx="1.6"/><path d="M8.3 10V7a3.7 3.7 0 1 1 7.4 0v3m-3.7 4.3v2.1"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="5.7"/><path d="m15 15 4.2 4.2"/></symbol>
+    <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 4h8v5.5a4 4 0 1 1-8 0zm0 2H4.3v2c0 2 1.3 3.6 3.7 3.6m8-5.6h3.7v2c0 2-1.3 3.6-3.7 3.6M12 14v4.7m-4 0h8"/></symbol>
+    <symbol id="i-stars" viewBox="0 0 24 24"><path d="M10 3.8c.8 3.8 2.5 5.5 6.2 6.2-3.7.8-5.4 2.5-6.2 6.3-.8-3.8-2.5-5.5-6.2-6.3 3.7-.7 5.4-2.4 6.2-6.2ZM18 13.8c.4 2 1.4 3 3.4 3.4-2 .5-3 1.4-3.4 3.5-.5-2.1-1.4-3-3.5-3.5 2.1-.4 3-1.4 3.5-3.4Z"/></symbol>
+    <symbol id="i-history" viewBox="0 0 24 24"><path d="M4.3 11.2a7.8 7.8 0 1 1 1.8 6m-2.5-9v4h4"/><path d="M12 7.7v4.6l3.3 2"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><path d="m4 16 4.8-4.5 3.4 3.2 2.7-3 5 4.8m-5.9-8.4h.1"/></symbol>
+  
+<symbol id="i-artist" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 21v-2.4A5.6 5.6 0 0 1 10.6 13h2.8a5.6 5.6 0 0 1 5.6 5.6V21M3 5V3h2m14 0h2v2M3 19v2h2m14 0h2v-2"/></symbol>
+<symbol id="i-box" viewBox="0 0 24 24"><path d="M3 10h18v8.4c0 1-1 1.6-1.9 1.6H4.9c-.9 0-1.9-.6-1.9-1.6zm0 0V7c0-2 1.2-3 3.2-3h11.6C19.8 4 21 5 21 7v3M8 4v6m8-6v6"/><path d="M9.6 10v3.8h4.8V10"/></symbol>
+<symbol id="i-market" viewBox="0 0 24 24"><path d="M4.5 10.5V20h15v-9.5M3 10.5h18l-2-5.6H5zM9 20v-6h6v6M3 10.5a2.3 2.3 0 0 0 4.5 0 2.3 2.3 0 0 0 4.5 0 2.3 2.3 0 0 0 4.5 0 2.3 2.3 0 0 0 4.5 0"/></symbol>
+<symbol id="i-cut" viewBox="0 0 24 24"><path d="M4 12h2.7m3.9 0h2.6m4.1 0H20m-4-4 4 4-4 4M5 5.5h8M5 18.5h8"/></symbol>
+<symbol id="i-sound" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zm12 .2a4.2 4.2 0 0 1 0 5.6m2.4-8a7.3 7.3 0 0 1 0 10.4"/></symbol>
+<symbol id="i-muted" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zm12.6 1.1 4 4m0-4-4 4"/></symbol>
+</svg>
+  <header class="lab-header" id="lab-header">
+    <a class="wordmark" href="#station" aria-label="相机世界拆包台">
+      <span class="wordmark-icon"><svg class="icon" aria-hidden="true"><use href="#i-lens"></use></svg></span>
+      <strong>相机世界</strong>
+    </a>
+    <div class="header-tools">
+      <button class="pill-button balance" type="button" data-route="market" aria-label="打开市场">
+        <svg class="icon" aria-hidden="true"><use href="#i-stars"></use></svg><strong id="account-silver" class="number">0</strong><span>银盐</span>
+      </button>
+      <button class="square-button chest-quick" type="button" data-chest title="升级宝箱" aria-label="升级宝箱">
+        <svg class="icon" aria-hidden="true"><use href="#i-box"></use></svg><b id="chest-count" class="tiny-badge number" hidden></b>
+      </button>
+      <button class="square-button" type="button" data-sound title="音效" aria-label="开启音效" aria-pressed="false">
+        <svg class="icon" aria-hidden="true"><use href="#i-muted"></use></svg>
+      </button>
+      <button class="square-button" type="button" data-archive title="存档" aria-label="管理存档">
+        <svg class="icon" aria-hidden="true"><use href="#i-save"></use></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section data-screen="station" id="station" aria-labelledby="station-title">
+      <div class="station-grid">
+        <aside id="station-left" class="station-sidebar"></aside>
+        <div class="station-center">
+          <div class="station-heading">
+            <h1 id="station-title">拆包台</h1>
+            <span class="lab-lights" aria-hidden="true"><i></i><i></i><i></i></span>
+            <button class="light-button station-info" type="button" data-odds>掉落概率</button>
+          </div>
+          <div class="lighttable" id="lighttable">
+            <div class="focus-guide" aria-hidden="true"><b></b><b></b><b></b><b></b></div>
+            <div id="stage-view" class="stage-view"></div>
+            <canvas id="particle-view" aria-hidden="true"></canvas>
+          </div>
+          <div id="tray" class="tray"></div>
+        </div>
+        <aside id="station-right" class="station-sidebar"></aside>
+      </div>
+    </section>
+
+    <section data-screen="market" class="inner-page" aria-labelledby="market-title" hidden>
+      <header class="page-heading"><div><h1 id="market-title">市场</h1><p>从货架领走封包，再回拆包台开包。</p></div>
+        <button class="button ghost" type="button" data-route="station"><svg class="icon" aria-hidden="true"><use href="#i-pack"></use></svg><span id="market-stock"></span></button>
+      </header>
+      <div id="market-view"></div>
+    </section>
+
+    <section data-screen="collection" class="inner-page" aria-labelledby="binder-title" hidden>
+      <header class="page-heading"><div><h1 id="binder-title">取景图鉴</h1><p id="binder-meta"></p></div><div class="binder-meter" id="binder-meter"></div></header>
+      <div class="binder-toolbar">
+        <div class="category-filter" id="binder-categories" role="group" aria-label="图鉴分类"></div>
+        <label class="search-field"><svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
+          <input type="search" id="binder-search" placeholder="卡名、学名、型号或作品" aria-label="搜图鉴"></label>
+      </div>
+      <div class="binder-subbar">
+        <div class="category-filter" id="binder-rarities" role="group" aria-label="稀有度筛选"></div>
+        <div class="binder-selects">
+          <label class="visually-labeled">卡池<select id="binder-pool"><option value="">全部卡池</option></select></label>
+          <label class="visually-labeled" id="binder-order-field" hidden>鸟类分类<select id="binder-order"><option value="">所有鸟目</option></select></label>
+          <label class="visually-labeled">收录状态<select id="binder-state"><option value="all">全部底片</option><option value="owned">已收录</option><option value="favorite">已收藏</option><option value="foil">幻彩底片</option><option value="missing">待收录</option></select></label>
+          <label class="visually-labeled">排序<select id="binder-sort"><option value="catalogue">图鉴顺序</option><option value="recent">最近收录</option><option value="rare">稀有优先</option></select></label>
+        </div>
+      </div>
+      <div class="binder-page-bar">
+        <p id="binder-caption" class="list-caption" aria-live="polite"></p>
+        <div id="binder-pager" class="pager"></div>
+      </div>
+      <div id="binder-grid" class="binder-grid"></div>
+      <div id="binder-pager-bottom" class="pager"></div>
+    </section>
+
+    <section data-screen="shoot" class="inner-page" aria-labelledby="shoot-title" hidden>
+      <header class="page-heading"><div><h1 id="shoot-title">拍摄委托</h1><p>通过一项委托，首次交付会寄来对应题材的封包。</p></div></header>
+      <div id="shoot-grid" class="shoot-grid"></div>
+    </section>
+
+    <section data-screen="achievements" class="inner-page" aria-labelledby="award-title" hidden>
+      <header class="page-heading"><div><h1 id="award-title">奖杯</h1><p id="award-meta"></p></div></header>
+      <div id="award-grid" class="award-grid"></div>
+    </section>
+  </main>
+
+  <nav class="dock" aria-label="游戏导航">
+    <a href="#station" data-nav="station" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-pack"></use></svg><span>拆包</span></a>
+    <a href="#market" data-nav="market"><svg class="icon" aria-hidden="true"><use href="#i-market"></use></svg><span>市场</span><b id="market-badge" class="tiny-badge number" hidden></b></a>
+    <a href="#collection" data-nav="collection"><svg class="icon" aria-hidden="true"><use href="#i-stack"></use></svg><span>图鉴</span></a>
+    <a href="#shoot" data-nav="shoot"><svg class="icon" aria-hidden="true"><use href="#i-camera"></use></svg><span>拍摄</span></a>
+    <a href="#achievements" data-nav="achievements"><svg class="icon" aria-hidden="true"><use href="#i-trophy"></use></svg><span>奖杯</span></a>
+  </nav>
+  <dialog id="lab-dialog" aria-labelledby="modal-title"><div id="modal-body"></div></dialog>
+  <div id="toasts" class="toasts" role="status" aria-live="polite"></div>
+  <footer class="project-footer"><span>独立摄影学习项目</span><a href="https://github.com/st-cx/camera-world" target="_blank" rel="noopener">源码</a><a href="https://github.com/st-cx/camera-world/blob/main/THIRD_PARTY.md" target="_blank" rel="noopener">素材许可</a></footer>
+  <noscript>请在浏览器中启用 JavaScript 来使用拆包台。</noscript>
+  <!-- camera-world bundle start -->
+  <script defer src="./data/gallery.js"></script>
+  <script defer src="./src/cards.js"></script>
+  <script defer src="./src/lab-state.js"></script>
+  <script defer src="./src/lab-motion.js"></script>
+  <script defer src="./src/lab-ui.js"></script>
+  <!-- camera-world bundle end -->
+</body>
+</html>
