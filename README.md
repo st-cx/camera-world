@@ -1,13 +1,29 @@
-# 相机世界 Camera World
+# 相机世界 · Camera World
 
-相机世界是一个独立的摄影学习游戏。从卡包里收集相机、镜头、鸟类、飞机、摄影作品和摄影师档案，也可以直接在图鉴里浏览底片。
+**简体中文** | [English](./README.en.md)
 
-[在浏览器里玩](https://st-cx.github.io/camera-world/) · [下载离线单文件](https://github.com/st-cx/camera-world/releases/latest) · [素材与数据许可](THIRD_PARTY.md)
+**[打开网页版](https://st-cx.github.io/camera-world/)** · [下载离线版 ZIP](https://github.com/st-cx/camera-world/releases/download/v1.0.0/camera-world-offline-v1.0.0.zip) · [存档迁移](#离线游玩与存档) · [素材许可](THIRD_PARTY.md)
 
-- 18,281 张卡片和 85 个卡池。打开卡片即可读中文介绍、查看原名和来源。
-- 拆包台支持撕开封条、逐张显影与整包翻阅。市场提供定时补给、主题封包和指定卡片兑换。
-- 摄影题材包括棚拍、街头、夜景、风光、国内漫展与国风汉服。摄影师档案附公开作品链接。
-- 图鉴支持按中文名、学名、型号或作品搜索，也支持筛选与跳页。
+想抓住翠鸟入水的一瞬间，快门该有多快？在「拍摄」里选光圈、快门和 ISO，按下快门看反馈。也可以直接翻开摄影图鉴，在 **18,281 张卡片、85 个卡池**里找器材、鸟类、飞机、摄影作品和摄影师。
+
+| 翠鸟入水 | 云海与山脊 | 客机离地 |
+| :---: | :---: | :---: |
+| ![翠鸟](docs/assets/cards/B06.webp) | ![日出时的山峰与云海](docs/assets/cards/P05.webp) | ![离地后的波音 787](docs/assets/cards/A06.webp) |
+| [Tony Wood](https://commons.wikimedia.org/wiki/File:Alcedo_atthis_-England-8_%28cropped%29.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Basile Morin](https://commons.wikimedia.org/wiki/File:Karst_peaks_with_sea_of_clouds_at_sunrise,_South_view_from_the_top_of_Mount_Nam_Xay,_Vang_Vieng,_Laos.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [4300streetcar](https://commons.wikimedia.org/wiki/File:Japan_Airlines_Boeing_787-9_JA867J_after_departing_Runway_33L_Boston_Feb_2025_3.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+
+*三张拍摄委托的封面均由原图缩放并转为 WebP。作者名链接到原图，更多照片见[逐卡署名表](docs/data/artwork-credits.csv)。*
+
+## 从哪儿开始
+
+- **想练拍摄**　打开「拍摄 → 翠鸟入水」，先试一组曝光参数，再按提示调整快门和感光度。首次通过委托会获得对应题材的封包。
+- **想收集卡片**　新存档有 10 个基础封包。到「拆包台」撕开封条，看底片逐张显影或整包翻阅。升到 3 级后可在「市场」领取定时补给、挑主题包或兑换指定卡片。
+- **想查照片**　在「图鉴」按中文名、学名、型号或作品名搜索，筛选卡池或跳页。打开卡片可看中文介绍、原名和出处。题材涵盖棚拍、街头、夜景、风光、国内漫展和国风汉服，摄影师档案还附有公开作品链接。
+
+## 离线游玩与存档
+
+从[发布页](https://github.com/st-cx/camera-world/releases/latest)下载离线 ZIP，解压后双击 `相机世界.html`。游戏和卡面都在单个文件里。
+
+**进度保存在当前浏览器。** 换电脑、切换网页和离线版，或准备清理浏览器数据时，先点右上角「存档 → 导出 JSON」。在目标版本打开「存档 → 选择存档文件」，导入刚才的 JSON。
 
 ## 本地运行
 
@@ -21,15 +37,7 @@ python -m http.server 8000 --bind 127.0.0.1 --directory docs
 
 网页使用原生 HTML、CSS 和 JavaScript。开发时可直接编辑 `docs/src/`，在浏览器刷新即可预览。
 
-## 离线版与存档
-
-从发布页下载 ZIP，解压并打开 `相机世界.html` 即可离线游玩。也可以从源码打包同一版单文件。
-
-```sh
-python tools/pack_offline.py
-```
-
-输出位于 `build/相机世界.html`。游戏进度由当前浏览器本地保存。要在离线版、网页版或另一台电脑之间迁移，可在游戏右上角打开「存档」，导出 JSON，再在目标版本导入。
+在仓库根目录执行 `python tools/pack_offline.py` 可生成 `build/相机世界.html`。
 
 ## 目录
 
